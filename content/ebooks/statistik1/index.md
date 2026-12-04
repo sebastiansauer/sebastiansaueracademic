@@ -1,6 +1,6 @@
 ---
 date: "2023-03-01"
-external_link: "https://statistik1.netlify.app/"
+external_link: "https://sebastiansauer.github.io/statistik1/"
 image:
   caption: Title Cover by Allison Horst
   focal_point: Smart
@@ -13,14 +13,14 @@ tags:
 - course
 title: Statistik1
 url_code: "https://github.com/sebastiansauer/statistik1"
-url_pdf: "https://statistik1.netlify.app/_book/statistik1.pdf"
-url_slides: "https://statistik1.netlify.app/"
+url_pdf: "https://sebastiansauer.github.io/statistik1/_book/statistik1.pdf"
+url_slides: "https://sebastiansauer.github.io/statistik1/"
 ---
   
   
  
 
-  <button onclick="window.location.href='https://statistik1.netlify.app/';">
+  <button onclick="window.location.href='https://sebastiansauer.github.io/statistik1/';">
      Hier geht's zum Buch "Statistik1"
     </button>
   

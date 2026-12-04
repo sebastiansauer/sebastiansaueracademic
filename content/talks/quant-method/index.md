@@ -8,6 +8,6 @@ summary: My brain is not meant for facts, is it?
 tags:
 - causal
 title: "The quantitative method in the sciences"
-url_pdf: https://data-se.netlify.app/slides/Lecture-quantitative-method/Lecture-quantitative-method.pdf
+url_pdf: https://sebastiansauer.github.io/data_se/slides/Lecture-quantitative-method/Lecture-quantitative-method.pdf
 ---
 

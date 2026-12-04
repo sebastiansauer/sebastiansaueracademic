@@ -11,9 +11,9 @@ tags:
 - tidyverse
 - course
 title: Handson data exploration with the R/tidyverse
-url_code: "http://data-se.netlify.com/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.Rmd"
-url_pdf: "http://data-se.netlify.com/slides/hands-on-data-exploration/hands-on-data-exploration-using-R.pdf"
-url_slides: "https://data-se.netlify.app/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.html#1"
+url_code: "https://sebastiansauer.github.io/data_se/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.Rmd"
+url_pdf: "https://sebastiansauer.github.io/data_se/slides/hands-on-data-exploration/hands-on-data-exploration-using-R.pdf"
+url_slides: "https://sebastiansauer.github.io/data_se/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.html#1"
 
 ---
 
@@ -21,7 +21,7 @@ url_slides: "https://data-se.netlify.app/slides/hands-on-data-exploration/handso
 
 </br>
 
-  <button onclick="window.location.href='https://data-se.netlify.app/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.html#1';">
+  <button onclick="window.location.href='https://sebastiansauer.github.io/data_se/slides/hands-on-data-exploration/handson-data-workshop_2018-11-21.html#1';">
      Handson data exploration with the tidyverse in R
     </button>
 

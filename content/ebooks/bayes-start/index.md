@@ -1,7 +1,7 @@
 ---
 date: "2024-01-01"
 # external_link: "https://sebastiansauer.github.io/datascience1/"
-external_link: "https://start-bayes.netlify.app/"
+external_link: "https://sebastiansauer.github.io/start-bayes/"
 image:
   caption: Title Cover by Klara Schaumann
   focal_point: Smart

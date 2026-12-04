@@ -1,6 +1,6 @@
 ---
 date: "2023-03-01"
-external_link: "https://hinweisbuch.netlify.app/"
+external_link: "https://sebastiansauer.github.io/Hinweise/"
 image:
   caption: Title Cover by Allison Horst
   focal_point: Smart
@@ -17,7 +17,7 @@ url_code: "https://github.com/sebastiansauer/hinweise"
   
  
 
-  <button onclick="window.location.href='https://hinweisbuch.netlify.app/';">
+  <button onclick="window.location.href='https://sebastiansauer.github.io/Hinweise/';">
      Hier geht's zum Buch "Hinweisbuch"
     </button>
   

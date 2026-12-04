@@ -1,6 +1,6 @@
 ---
 date: 2024-01-01
-external_link: "https://hinweisbuch.netlify.app/"
+external_link: "https://sebastiansauer.github.io/Hinweise/"
 
 image:
   caption: Title Cover by Sebastian Sauer

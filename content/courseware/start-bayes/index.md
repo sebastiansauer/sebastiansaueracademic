@@ -13,7 +13,7 @@ tags:
 - course
 title: "Start:Bayes!"
 url_code: "https://github.com/sebastiansauer/start-bayes"
-url_slides: "https://start-bayes.netlify.app/"
+url_slides: "https://sebastiansauer.github.io/start-bayes/"
 url_pdf: ""
 url_video: "https://www.youtube.com/channel/UCkvdtj8maE7g-SOCh4aDB9g"
 ---
