@@ -53,8 +53,11 @@ Die Verarbeitung dieser Daten erfolgt, um die Funktionsfähigkeit der Webseite s
 
 Unsere Webseite verwendet keine Cookies.
 
+### Schriftarten
+Die auf dieser Webseite verwendeten Schriftarten (Montserrat, Roboto, Roboto Mono) werden lokal von unserem Hosting-Anbieter GitHub ausgeliefert. Es erfolgt keine Verbindung zu Servern von Google oder anderen Schriftanbietern.
+
 ### Einbindung von Drittinhalten
-Es können Inhalte von Drittanbietern wie Videos, Schriftarten oder Karten eingebunden sein. Beim Abruf dieser Inhalte wird Ihre IP-Adresse möglicherweise an den Drittanbieter übertragen. Für weitere Informationen konsultieren Sie bitte die Datenschutzrichtlinien der jeweiligen Anbieter.
+Es können Inhalte von Drittanbietern wie Videos oder Karten eingebunden sein. Beim Abruf dieser Inhalte wird Ihre IP-Adresse möglicherweise an den Drittanbieter übertragen. Für weitere Informationen konsultieren Sie bitte die Datenschutzrichtlinien der jeweiligen Anbieter.
 
 ## Ihre Rechte
 
@@ -131,7 +134,7 @@ sebastian.sauer@hs-ansbach.de
 
 Wir behalten uns vor, diese Datenschutzhinweise jederzeit anzupassen, um sie an geänderte Rechtslagen oder bei Änderungen des Dienstes sowie der Datenverarbeitung anzupassen.
 
-Stand: 15. November 2024
+Stand: 4. Dezember 2026
 
 
 
@@ -170,8 +173,11 @@ The processing of this data is carried out to ensure the functionality of the we
 ### Cookies
 Our website does not use cookies.
 
-Integration of Third-Party Content
-Content from third-party providers, such as videos, fonts, or maps, may be integrated. When accessing this content, your IP address may be transmitted to the third-party provider. For more information, please refer to the privacy policies of the respective providers.
+### Fonts
+The fonts used on this website (Montserrat, Roboto, Roboto Mono) are served locally by our hosting provider GitHub. No connection is made to Google or other font providers.
+
+### Integration of Third-Party Content
+Content from third-party providers, such as videos or maps, may be integrated. When accessing this content, your IP address may be transmitted to the third-party provider. For more information, please refer to the privacy policies of the respective providers.
 
 ## Your Rights
 You have the following rights concerning the personal data relating to you:
