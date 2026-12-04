@@ -10,10 +10,10 @@ tags:
 - statistics
 - inference
 - course
-title: Vorhersagemodellierung (2021)
-url_code: "https://sebastiansauer.github.io/vorhersagemodellierung"
+title: Vorhersagemodellierung
+url_code: "https://sebastiansauer.github.io/datascience1/"
 url_pdf: ""
-url_slides: "https://sebastiansauer.github.io/vorhersagemodellierung/index.html#themen"
+url_slides: "https://sebastiansauer.github.io/datascience1/"
 url_video: "https://www.youtube.com/channel/UCkvdtj8maE7g-SOCh4aDB9g"
 ---
 

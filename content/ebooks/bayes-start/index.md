@@ -15,14 +15,14 @@ tags:
 title: "Bayes:Start"
 url_code: "https://github.com/sebastiansauer/start-bayes/tree/main"
 # url_pdf: ""
-# url_slides: "https://sebastiansauer.github.io/bayes-start/#skript-schnell"
+# url_slides: "https://sebastiansauer.github.io/start-bayes/#skript-schnell"
 url_video: "https://www.youtube.com/channel/UCkvdtj8maE7g-SOCh4aDB9g"
 ---
 
 
 </br>
 
-  <button onclick="window.location.href='https://sebastiansauer.github.io/bayes-start/#skript-schnell';">
+  <button onclick="window.location.href='https://sebastiansauer.github.io/start-bayes/#skript-schnell';">
      Hier geht's zum Skript "Bayes: Start! Inferenzstatistik mit Bayes"
     </button>
 

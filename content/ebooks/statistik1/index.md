@@ -13,7 +13,6 @@ tags:
 - course
 title: Statistik1
 url_code: "https://github.com/sebastiansauer/statistik1"
-url_pdf: "https://sebastiansauer.github.io/statistik1/_book/statistik1.pdf"
 url_slides: "https://sebastiansauer.github.io/statistik1/"
 ---
   

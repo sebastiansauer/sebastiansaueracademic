@@ -11,7 +11,7 @@ tags:
 - statistics
 - research
 - course
-title: Forschungspraktikum in Psychologie (2022 edition)
+title: Forschungspraktikum in Psychologie
 url_code: "https://github.com/sebastiansauer/fopra"
 url_pdf: ""
 url_slides: "https://github.com/sebastiansauer/fopra/tree/main/Skript-Folien"

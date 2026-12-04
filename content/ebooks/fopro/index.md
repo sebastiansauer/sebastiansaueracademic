@@ -22,7 +22,7 @@ url_video: "https://www.youtube.com/channel/UCkvdtj8maE7g-SOCh4aDB9g"
 </br>
 
   <button onclick="window.location.href='https://sebastiansauer.github.io/fopra/';">
-     Hier geht's zum Skript "Forschungsprojekt in Psychologie (2023 edition)"
+     Hier geht's zum Skript "Forschungsprojekt in Psychologie"
     </button>
 
 
