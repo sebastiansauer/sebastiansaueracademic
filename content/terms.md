@@ -70,3 +70,6 @@ Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten d
 
 
 Impressum vom Impressum Generator der Kanzlei Hasselbach, Fachanwälte für Familienrecht
+
+
+Stand der Seite: {{< builddate >}}
