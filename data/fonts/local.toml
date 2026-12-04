@@ -1,0 +1,8 @@
+# Wie das Font-Theme "minimal", aber ohne Google Fonts: die Schriften liegen
+# lokal in static/fonts und werden in assets/scss/custom.scss eingebunden.
+name = "Local"
+
+heading_font = "Montserrat"
+body_font = "Roboto"
+nav_font = "Roboto"
+mono_font = "Roboto Mono"
