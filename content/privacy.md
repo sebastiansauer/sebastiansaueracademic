@@ -1,13 +1,12 @@
 ---
 commentable: false
 date: "2018-06-28T00:00:00+01:00"
-draft: true
 editable: false
 header:
   caption: ""
   image: ""
 share: false
-title: Privacy Policy
+title: Datenschutz
 ---
 
 
@@ -30,7 +29,7 @@ Prof. Dr. habil. Sebastian Sauer, Residenzstr. 10, 90522 Ansbach, sebastian.saue
 ### Hosting durch GitHub
 
 Unsere Webseite wird von GitHub Inc., 88 Colin P. Kelly Jr. St, San Francisco, CA 94107, USA ("GitHub") gehostet. GitHub verarbeitet in unserem Auftrag Daten von Webseitenbesuchern (z.B. IP-Adressen). Dies ist für den Betrieb der Webseite und die Bereitstellung von Inhalten erforderlich.
-GitHub ist unter dem Privacy-Shield-Abkommen zertifiziert und bietet hierdurch eine Garantie, das europäische Datenschutzrecht einzuhalten (<https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active>).
+Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (<https://www.dataprivacyframework.gov/>), sofern GitHub dort zertifiziert ist, ersatzweise auf Standardvertragsklauseln.
 
 
 Weitere Informationen zum Datenschutz bei GitHub finden Sie in der Datenschutzerklärung von GitHub: <https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement>
@@ -55,11 +54,11 @@ Die Verarbeitung dieser Daten erfolgt, um die Funktionsfähigkeit der Webseite s
 Unsere Webseite verwendet keine Cookies.
 
 ### Einbindung von Drittinhalten
-Es können Inhalte von Drittanbietern wie Videos, Schriftarten oder Karten eingebunden sein. Beim Abruf dieser Inhalte wird Ihre IP-Adresse möglicherweise an den Drittanbieter übertragen. Für weitere Informationen konsultiere bitte die Datenschutzrichtlinien der jeweiligen Anbieter.
+Es können Inhalte von Drittanbietern wie Videos, Schriftarten oder Karten eingebunden sein. Beim Abruf dieser Inhalte wird Ihre IP-Adresse möglicherweise an den Drittanbieter übertragen. Für weitere Informationen konsultieren Sie bitte die Datenschutzrichtlinien der jeweiligen Anbieter.
 
 ## Ihre Rechte
 
-Sie habengegenüber uns folgende Rechte hinsichtlich der dich betreffenden personenbezogenen Daten: 
+Sie haben gegenüber uns folgende Rechte hinsichtlich der Sie betreffenden personenbezogenen Daten: 
 Recht auf Auskunft (Art. 15 DSGVO)
 Recht auf Berichtigung (Art. 16 DSGVO)
 Recht auf Löschung (Art. 17 DSGVO)
@@ -67,7 +66,7 @@ Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
 Recht auf Datenübertragbarkeit (Art. 20 DSGVO)
 Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)
 
-Sie haben zudem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung deiner personenbezogenen Daten durch uns zu beschweren.
+Sie haben zudem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten durch uns zu beschweren.
 
 ## Anwendbare Rechtsgrundlagen
 
@@ -150,7 +149,7 @@ Prof. Dr. habil. Sebastian Sauer, Residenzstr. 10, 90522 Ansbach, sebastian.saue
 
 ### Hosting by GitHub
 Our website is hosted by GitHub Inc., 88 Colin P. Kelly Jr. St, San Francisco, CA 94107, USA ("GitHub"). GitHub processes data from website visitors (e.g., IP addresses) on our behalf. This is necessary for the operation of the website and the provision of content.
-GitHub is certified under the Privacy Shield Agreement, providing a guarantee to comply with European data protection law (https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active).
+Transfers to the USA rely on the European Commission's adequacy decision for the EU-US Data Privacy Framework (https://www.dataprivacyframework.gov/), where GitHub is certified, otherwise on standard contractual clauses.
 
 Further information on data protection at GitHub can be found in GitHub's Privacy Statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
 
