@@ -4,14 +4,14 @@ date: "2021-10-01"
 image:
   caption: Title Cover by FontAwesome
   focal_point: Smart
-summary: R-Blitzkurs (German)
+summary: R crash course (German)
 tags:
 - R
 - statistics
 - inference
 - course
 - blitz
-title: R-Blitzkurs
+title: R Crash Course
 url_code: "https://github.com/sebastiansauer/r-blitzkurs"
 url_pdf: ""
 url_slides: "https://sebastiansauer.github.io/r-blitzkurs/"

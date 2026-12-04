@@ -11,7 +11,7 @@ tags:
 - statistics
 - research
 - course
-title: Forschungspraktikum in Psychologie
+title: Research Internship in Psychology
 url_code: "https://github.com/sebastiansauer/fopra"
 url_pdf: ""
 url_slides: "https://github.com/sebastiansauer/fopra/tree/main/Skript-Folien"

@@ -10,7 +10,7 @@ tags:
 - teaching
 - survey
 - datawrangling
-title: Wie man Umfragen auswertet
+title: How to analyze surveys
 url_code: "https://sebastiansauer.github.io/umfragen-auswerten/index.html"
 url_pdf: "https://sebastiansauer.github.io/umfragen-auswerten/index.html"
 

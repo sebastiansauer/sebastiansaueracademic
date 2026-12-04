@@ -9,7 +9,7 @@ tags:
 - writing
 - teaching
 - exam
-title: Textbausteine zur Korrektur
+title: Text snippets for grading theses
 url_code: "https://github.com/sebastiansauer/textbausteine-korrektur"
 url_pdf: "https://sebastiansauer.github.io/textbausteine-korrektur/Textbausteine-Korrektur.html"
 url_slides: "https://sebastiansauer.github.io/textbausteine-korrektur/Textbausteine-Korrektur.html"

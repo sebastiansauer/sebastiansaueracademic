@@ -10,7 +10,7 @@ tags:
 - statistics
 - inference
 - course
-title: Vorhersagemodellierung
+title: Predictive Modelling
 url_code: "https://sebastiansauer.github.io/datascience1/"
 url_pdf: ""
 url_slides: "https://sebastiansauer.github.io/datascience1/"
