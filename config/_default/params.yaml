@@ -43,7 +43,7 @@ header:
 
 footer:
   copyright:
-    notice: 
+    notice: '© {year} Sebastian Sauer · {license}'
     license:
       enable: true
       allow_derivatives: false
