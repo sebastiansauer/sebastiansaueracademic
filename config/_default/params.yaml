@@ -61,12 +61,12 @@ locale:
 
 features:
   syntax_highlighter:
-    enable: true
+    enable: false
     extra_languages:
       - r
       - latex
   math:
-    enable: true 
+    enable: false
   privacy_pack:
     enable: false
   repository:
@@ -102,7 +102,7 @@ extensions:
     branch: main
     local_backend: false
   academicons:
-    enable: true
+    enable: false
 
 # Security
 

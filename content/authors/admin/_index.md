@@ -25,7 +25,7 @@ role: Professor for statistics and data science
 social:
 - icon: envelope
   icon_pack: fas
-  link: /#contact
+  link: '#contact'
 - icon: graduation-cap
   icon_pack: fas
   link: https://scholar.google.de/citations?user=r-2ssnAAAAAJ&hl=de
